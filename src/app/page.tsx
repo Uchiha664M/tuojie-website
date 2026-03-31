@@ -5,6 +5,8 @@ import NavBar from "@/components/NavBar";
 import BottomNav from "@/components/BottomNav";
 import FOMOTicker from "@/components/FOMOTicker";
 import JobCard from "@/components/JobCard";
+import EnhancedHero from "@/components/EnhancedHero";
+import InsuranceBenefits from "@/components/InsuranceBenefits";
 import { JOBS, COMPANIES } from "@/lib/data";
 import TuojieLogo from "@/components/TuojieLogo";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -19,46 +21,8 @@ export default function Home() {
 
       <main className="flex-1 flex flex-col items-center pb-safe">
 
-        {/* ─── Hero: The East African Bridge ─── */}
-        <section className="w-full relative z-10 pt-32 pb-24 px-6 overflow-hidden">
-          {/* Background Elements modified for light mode */}
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-tuojie-blue/10 via-background to-background" />
-          <div className="absolute top-20 right-0 w-[800px] h-[800px] bg-tuojie-blue/5 rounded-full blur-[120px] pointer-events-none" />
-          <div className="absolute bottom-0 left-[-200px] w-[600px] h-[600px] bg-tuojie-teal/5 rounded-full blur-[100px] pointer-events-none" />
-          
-          <div className="max-w-5xl mx-auto relative z-10 text-center">
-            <div className="animate-fade-up opacity-0 delay-100 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tuojie-blue/5 border border-tuojie-teal/30 text-xs font-bold text-tuojie-teal tracking-widest uppercase mb-8">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-tuojie-teal opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-tuojie-teal" />
-              </span>
-              {t("Strategic Investment Opportunity", "战略投资机遇")}
-            </div>
-            
-            <h1 className="animate-fade-up opacity-0 delay-200 text-5xl md:text-7xl font-extrabold leading-[1.1] mb-6 text-foreground tracking-tight">
-              {t("TUOJIE", "拓界现象")} <br/> <span className="text-tuojie-blue">{t("The East African Bridge.", "东非商业之桥。")}</span>
-            </h1>
-            
-            <p className="animate-fade-up opacity-0 delay-300 text-foreground/70 text-lg md:text-xl font-medium mb-10 max-w-3xl mx-auto leading-relaxed">
-              {t("The Zero-Friction Operational Ecosystem for Asian Enterprise in Uganda & The EAC.", "为在乌干达及东非共同体的亚洲企业打造的零摩擦运营生态系统。")} 
-              <br className="hidden md:block" />
-              <strong className="text-foreground font-semibold">
-                {t("Your walled garden. We handle the friction. You handle the growth.", "您的专属护城河。我们解决一切阻力，您只管专注增长。")}
-              </strong>
-            </p>
-
-            {/* Dual CTA */}
-            <div className="animate-fade-up opacity-0 delay-500 flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <Link href="/employer" className="w-full sm:w-auto bg-tuojie-teal text-white px-8 py-4 rounded-badge text-sm font-bold shadow-lg hover:shadow-xl hover:bg-tuojie-teal-dark transition-all flex items-center justify-center gap-2">
-                {t("Secure Your Entry", "保障您的入驻")}
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </Link>
-              <Link href="/jobs" className="w-full sm:w-auto bg-tuojie-card border border-tuojie-border text-foreground px-8 py-4 rounded-badge text-sm font-bold hover:border-foreground/30 hover:bg-tuojie-surface transition-all flex items-center justify-center gap-2">
-                {t("Access The Tuojie App", "访问拓界应用客户端")}
-              </Link>
-            </div>
-          </div>
-        </section>
+        {/* ─── Enhanced Hero with Premium Animations ─── */}
+        <EnhancedHero />
 
         {/* ─── Market Reality ─── */}
         <section className="w-full relative bg-tuojie-surface border-y border-tuojie-border py-24 px-6 overflow-hidden">
@@ -185,6 +149,9 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* ─── Premium Insurance & Benefits Package ─── */}
+        <InsuranceBenefits />
 
         {/* ─── Tuojie App Section (Pillar 2 Deep Dive) ─── */}
         <section className="w-full relative bg-tuojie-surface border-y border-tuojie-border py-24 px-6 overflow-hidden">
